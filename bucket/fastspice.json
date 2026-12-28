@@ -1,19 +1,19 @@
 {
-    "version": "1.0.5",
+    "version": "1.1.0",
     "description": "Fast LTspice-compatible SPICE circuit simulator",
     "homepage": "https://github.com/xuio/fastspice",
     "license": "MIT-0",
     "notes": "x64 builds need a CPU with AVX2 and FMA (x86-64-v3).",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/xuio/fastspice/releases/download/v1.0.5/fastspice-1.0.5-x86_64-pc-windows-msvc.zip",
-            "hash": "8ada03499c680955725598b4ba5fb23f14ba6b3a18a7983f0dcb272098826d88",
-            "extract_dir": "fastspice-1.0.5-x86_64-pc-windows-msvc"
+            "url": "https://github.com/xuio/fastspice/releases/download/v1.1.0/fastspice-1.1.0-x86_64-pc-windows-msvc.zip",
+            "hash": "2ba57d1b15c39e514c5809657f2b9fb6a740452064273712cf5630152c052151",
+            "extract_dir": "fastspice-1.1.0-x86_64-pc-windows-msvc"
         },
         "arm64": {
-            "url": "https://github.com/xuio/fastspice/releases/download/v1.0.5/fastspice-1.0.5-aarch64-pc-windows-msvc.zip",
-            "hash": "958acf7556c38b47408524bd33d69e9513330f237b69220fc5c89dbb62177997",
-            "extract_dir": "fastspice-1.0.5-aarch64-pc-windows-msvc"
+            "url": "https://github.com/xuio/fastspice/releases/download/v1.1.0/fastspice-1.1.0-aarch64-pc-windows-msvc.zip",
+            "hash": "eb8e416856b38a80165a110bd778e78d78a68372b98d80929ee8ca51e1a97343",
+            "extract_dir": "fastspice-1.1.0-aarch64-pc-windows-msvc"
         }
     },
     "bin": "fastspice.exe",
